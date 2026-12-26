@@ -2,8 +2,9 @@
 $cv-red: #980000;
 $body-color: #24282d;
 $link-color: $cv-red;
-$font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
-$headings-font-family: Charter, "Bitstream Charter", Georgia, serif;
+$site-font: Charter, "Bitstream Charter", Georgia, serif;
+$font-family-sans-serif: $site-font;
+$headings-font-family: $site-font;
 $headings-font-weight: 600;
 $navbar-bg: #ffffff;
 $navbar-fg: #4a5058;

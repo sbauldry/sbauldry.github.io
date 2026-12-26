@@ -7,7 +7,8 @@
   grid(columns: (4.6em, 1fr), date, body),
 )
 #set text(hyphenate: false)
-#set par(justify: false)
+#set par(justify: false, leading: 0.48em)
+#set list(marker: [•])
 #show link: set text(fill: rgb("#1155cc"))
 #show heading.where(level: 1): set text(fill: cv-red, size: 13pt)
 #show heading.where(level: 1): set block(above: 1.5em, below: 0.8em, sticky: true)
