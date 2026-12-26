@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - index.qmd
+    - cv.qmd
+  resources:
+    - .nojekyll
+
+engine: markdown
+from: markdown-smart
+lang: en
+
+website:
+  title: "Shawn Bauldry"
+  search: false
+  navbar:
+    right:
+      - text: Home
+        href: index.qmd
+      - text: CV
+        href: cv.qmd
+
+format:
+  html:
+    theme: [default, assets/site.scss]
+    format-links: false
+    anchor-sections: false

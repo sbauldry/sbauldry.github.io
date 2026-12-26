@@ -1,0 +1,9 @@
+/.quarto/
+.DS_Store
+**/*.quarto_ipynb
+
+# Original materials: kept locally, never published
+/bauldry-cv.docx
+/website-blurb.rtf
+/Bauldry-website.jpg
+/.claude/

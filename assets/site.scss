@@ -1,0 +1,39 @@
+/*-- scss:defaults --*/
+$cv-red: #980000;
+$body-color: #24282d;
+$link-color: $cv-red;
+$font-family-sans-serif: "Helvetica Neue", Arial, sans-serif;
+$headings-font-family: Charter, "Bitstream Charter", Georgia, serif;
+$headings-font-weight: 600;
+$navbar-bg: #ffffff;
+$navbar-fg: #4a5058;
+$navbar-hl: $cv-red;
+
+/*-- scss:rules --*/
+.navbar { border-bottom: 1px solid #e3e1dd; }
+.navbar-title { font-family: $headings-font-family; color: $body-color; }
+
+/* Home */
+.home { display: grid; grid-template-columns: 300px minmax(0, 1fr); gap: 3rem; margin-top: 2rem; }
+.portrait p, .portrait figure { margin: 0; }
+.portrait img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: top; border-radius: 4px; }
+.bio h1 { margin-top: 0; font-size: 2.4rem; }
+.bio h2.anchored, .bio h2 { color: $body-color; font-size: 1.25rem; border: 0; margin-top: 2rem; }
+@media (max-width: 767px) {
+  .home { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; margin-top: .5rem; }
+  .portrait { max-width: 260px; }
+}
+
+/* CV */
+.btn-cv { background: $cv-red; color: #fff; }
+.btn-cv:hover, .btn-cv:focus-visible { background: darken($cv-red, 8%); color: #fff; }
+.cv-date { color: #5d636b; }
+.cv-contact { display: flex; flex-wrap: wrap; gap: .25rem 4rem; margin-bottom: 1rem; }
+main h2 { color: $cv-red; }
+main h3 { font-size: 1.1rem; font-style: italic; margin-top: 1.5rem; }
+main a { overflow-wrap: anywhere; }
+main dl { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); row-gap: .35rem; }
+main dt { font-weight: 400; font-variant-numeric: tabular-nums; }
+main dd, main dd p { margin: 0; }
+main dt:has(+ dd .sub) { padding-left: 1rem; }
+main dd .sub { display: block; padding-left: 1rem; }
