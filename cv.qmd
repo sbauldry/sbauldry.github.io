@@ -27,7 +27,7 @@ format:
 :::
 
 ::: {.cv-date}
-December 2026
+January 2027
 :::
 
 ::: {.cv-contact}
